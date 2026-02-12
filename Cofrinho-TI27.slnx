@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Cofrinho-TI27.Core/Cofrinho-TI27.Core.csproj" />
+  <Project Path="Cofrinho-TI27/Cofrinho-TI27.UI.csproj" />
+</Solution>
